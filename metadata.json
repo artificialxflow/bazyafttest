@@ -1,0 +1,6 @@
+{
+  "name": "پسماند بابل - سامانه هوشمند مدیریت و بازیافت زباله",
+  "description": "سامانه هوشمند جمع‌آوری، بازیافت و مدیریت پسماند شهری و صنعتی بابل با قابلیت ثبت درخواست آنلاین، نقشه مراکز بازیافت، کیف پول و امتیاز سبز، و هوش مصنوعی تفکیک پسماند",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
